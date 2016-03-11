@@ -1,1 +1,1 @@
-Welcome to the cctz wiki!
+* [FAQ](https://github.com/google/cctz/wiki/FAQ)
