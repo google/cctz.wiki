@@ -1,1 +1,0 @@
-* [FAQ](https://github.com/google/cctz/wiki/FAQ)
