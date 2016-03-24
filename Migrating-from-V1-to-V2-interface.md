@@ -1,10 +1,10 @@
-CCTZ was first announced in September 2015. We refer to that version of the library as v1, and the interface to the v1 library is described in the src/cctz.h file.
+CCTZ was first announced in September 2015. We refer to that version of the library as v1, and the interface to the v1 library is described in the [src/cctz.h](https://github.com/google/cctz/blob/v1.0/src/cctz.h) file.
 
 In early April 2016 CCTZ v2 was released, which added support for a complete civil-time library as well as a time-zone library. Unfortunately, the interface for v2 is not backward compatible with v1, but the migration to the new v2 interface should not be very difficult. This document exists to help callers with the transition from the v1 interface to the v2 interface.
 
 ## Which headers should I use?
 
-The complete v1 interface is defined in a single header file: src/cctz.h. CCTZ v2 includes two separate libraries that are each declared in their own header file.
+The complete v1 interface is defined in a single header file: [src/cctz.h](https://github.com/google/cctz/blob/v1.0/src/cctz.h). CCTZ v2 includes two separate libraries that are each declared in their own header file.
 
 * The Civil-Time Library: include/civil_time.h
 * The Time-Zone Library: include/time_zone.h
@@ -25,4 +25,4 @@ Some differences:
 
 ## Can I see some before/after code?
 
-Sure. Take a look at the https://github.com/google/cctz/blob/master/src/cctz.h file that implements the v1 API in terms of the v2 API.
+Sure. Take a look at the src/cctz.h file that implements the v1 API in terms of the v2 API.
