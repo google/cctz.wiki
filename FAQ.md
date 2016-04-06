@@ -23,8 +23,8 @@ Date's (i.e., a year, month, and day following the rules of the Gregorian calend
 
 ```c++
 #include "civil_time.h"
-cctz::civil_day april_fools(2016, 4, 1);
-cctz::civil_day tax_day = april_fools + 14;
+cctz::civil_day google_ipo(2004, 8, 19);
+cctz::civil_day early_retirement = google_ipo + 1;
 ```
 
 # How do I get the offset for a time zone?
