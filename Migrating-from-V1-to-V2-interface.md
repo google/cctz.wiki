@@ -9,7 +9,7 @@ The complete v1 interface is defined in a single header file: [src/cctz.h](https
 * The Civil-Time Library: include/civil_time.h
 * The Time-Zone Library: include/time_zone.h
 
-The civil-time library is independent and usable on its own if time-zone support is not needed. The time-zone library depends on the civil-time library as well as `<chrono>`.
+The civil-time library is independent and usable on its own. The time-zone library depends on the civil-time library as well as `<chrono>`.
 
 ## The v1 interface still seems to work, what gives?
 
