@@ -29,7 +29,7 @@ cctz::civil_day early_retirement = google_ipo + 1;
 
 # How do I get the offset for a time zone?
 
-Well-written time code should never care about UTC offsets. Seriously. Time-zone offsets can and do change, and they are only valid at particular times. Moreover, there is nothing correct that can be done with a UTC offset other than print it, and for this there is the `cctz::format()` function. So, the answer to the question is that you should never care about the UTC offset.
+Well-written time code should never care about UTC offsets. Seriously. Time-zone offsets can and do change, and they are only valid at particular times. Moreover, there is nothing strictly correct that can be done with a UTC offset other than print it, and for this there is the `cctz::format()` function. So, the answer to the question is that you should never care about the UTC offset&mdash;use `cctz::time_zone` instead.
 
 # Oh, come on. Just tell me how to get the offset, please.
 
@@ -50,3 +50,9 @@ Rule of thumb: **never** do arithmetic with a UTC offset.
 # Where is the data used by the CCTZ time-zone library?
 
 The CCTZ time-zone library uses the compiled [IANA time-zone database](https://www.iana.org/time-zones) files that exist on the system. These are typically found in `/usr/share/zoneinfo` or in the directory named in the `TZDIR` environment variable.
+
+# What about leap seconds?
+
+The CCTZ libraries assume the POSIX definition of `time_t`, which defines minutes as having exactly 60 seconds. This definition is incompatible with leap seconds, allowing CCTZ libraries to present a simplified interface.
+
+Note: Leap-second support could be added to the CCTZ time-zone API, but it would only be applicable for users with a system clock that ticks [TAI](https://en.wikipedia.org/wiki/International_Atomic_Time), and uses the leap-second encoded (i.e., "*right*") zoneinfo files.
