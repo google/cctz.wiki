@@ -8,14 +8,14 @@ Civil time is the legally recognized representation of time for ordinary affairs
 
 # What is a *time zone*?
 
-Time zones are geo-political regions within which human-defined rules are shared to convert between the absolute-time and civil-time domains. A time zone's rules include things like the region's offset from the UTC time standard, daylight-saving adjustments, and short abbreviation strings. Time zones often have a history of disparate rules that apply only for certain periods, because the rules may change at the whim of a region's local government. For this reason, time-zone rules are usually compiled into data snapshots that are used at runtime to perform conversions between absolute and civil times. Time zones are named using names defined by the [IANA time zone database](https://www.iana.org/time-zones). Examples of time zone names are
+Time zones are geo-political regions within which human-defined rules are shared to convert between the absolute-time and civil-time domains. A time zone's rules include things like the region's offset from the UTC time standard, daylight-saving adjustments, and short abbreviation strings. Time zones often have a history of disparate rules that apply only for certain periods, because the rules may change at the whim of a region's local government. For this reason, time-zone rules are usually compiled into data snapshots that are used at runtime to perform conversions between absolute and civil times. Time zones are named using names defined by the [IANA time-zone database](https://www.iana.org/time-zones). Examples of time-zone names are
 
 * "America/Los_Angeles"
 * "Europe/London"
 * "Australia/Sydney"
 * "Asia/Tokyo"
 
-Note that "PST" and "EDT" are abbreviations, not time zone names.
+Note that "PST" and "EDT" are abbreviations, not time-zone names.
 
 # How do I represent a "date"?
 
@@ -49,4 +49,4 @@ Rule of thumb: **never** do arithmetic with a UTC offset.
 
 # Where is the data used by the CCTZ time-zone library?
 
-The CCTZ time-zone library uses the compiled [IANA time zone database](https://www.iana.org/time-zones) files that exist on the system. These are typically found in `/usr/share/zoneinfo` or in the directory named in the `TZDIR` environment variable.
+The CCTZ time-zone library uses the compiled [IANA time-zone database](https://www.iana.org/time-zones) files that exist on the system. These are typically found in `/usr/share/zoneinfo` or in the directory named in the `TZDIR` environment variable.
