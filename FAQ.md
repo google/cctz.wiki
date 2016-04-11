@@ -29,11 +29,11 @@ cctz::civil_day early_retirement = google_ipo + 1;
 
 # How do I get the offset for a time zone?
 
-Well-written time code should never care about UTC offsets. Seriously. Time-zone offsets can and do change, and they are only valid at particular times. Moreover, there is nothing strictly correct that can be done with a UTC offset other than print it, and for this there is the `cctz::format()` function. So, the answer to the question is that you should never care about the UTC offset&mdash;use `cctz::time_zone` instead.
+Well-written time code should never care about UTC offsets. Seriously. Time-zone offsets can and do change, and they are only valid at particular times. Code that depends on a specific UTC offset is fragile. Printing an offset with `cctz::format()` is fine, but *computing* with an offset is almost certainly a mistake. So, the answer to the question is that your application should depend on `cctz::time_zone` rather than a specific offset.
 
 # Oh, come on. Just tell me how to get the offset, please.
 
-OK, fine. We're aware that there are some regrettable APIs that require UTC offsets. In these cases you can get the offset from the `cctz::time_zone::absolute_lookup` struct. But note that the offset is only valid for the specific time point that was used to look it up.
+OK, fine. We're aware that there are some legacy APIs that require UTC offsets. In these cases you can get the offset from the `cctz::time_zone::absolute_lookup` struct. But note that the offset is only valid for the specific time point that was used to look it up.
 
 # How do I compute a "local" time point?
 
